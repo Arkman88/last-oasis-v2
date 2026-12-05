@@ -1,0 +1,234 @@
+[
+  {
+    "assetId": "metal_crate_p004",
+    "category": "props",
+    "originalUrl": "assets/models/metal_crate_p004.glb",
+    "ktx2Url": "assets/models-ktx2/metal_crate_p004.glb"
+  },
+  {
+    "assetId": "workbench_p006",
+    "category": "props",
+    "originalUrl": "assets/models/props/workbench_p006/65086bb38d701a877d469f950a244b971967588ca5f6ac6fc07dfb7d20215b2b.glb",
+    "ktx2Url": "assets/models-ktx2/props/workbench_p006/96b33e827e29e7488ea9edbcfca9f973e7d1f920e401d474ce431482d9cd8baa.glb",
+    "triangles": 992,
+    "textureCount": 3,
+    "textureResolutions": [
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ],
+      [
+        1024,
+        1024
+      ]
+    ],
+    "originalBytes": 2578456,
+    "ktx2Bytes": 1553360,
+    "sourceSha256": "65086bb38d701a877d469f950a244b971967588ca5f6ac6fc07dfb7d20215b2b",
+    "ktx2Sha256": "96b33e827e29e7488ea9edbcfca9f973e7d1f920e401d474ce431482d9cd8baa",
+    "publisherPolicySha256": "a8638b9a71f7a819129c8221e703bc41e7cca3227df93717535d27b5339bcd8c"
+  },
+  {
+    "assetId": "server_rack_dc001",
+    "category": "datacenter",
+    "originalUrl": "assets/models/server_rack_dc001.glb",
+    "ktx2Url": "assets/models-ktx2/server_rack_dc001.glb"
+  },
+  {
+    "assetId": "survivor_jake",
+    "category": "characters",
+    "originalUrl": "assets/models/characters/survivor_jake/7c1494ec8aadf97e37e0a567bd5f446be394e4ff2fa02a67c7b8a9ecd213478a.glb",
+    "ktx2Url": "assets/models-ktx2/characters/survivor_jake/af32d851912dc818c5da9eeb33c5564e337a4d39cb435619a9a5b0c0011612e8.glb",
+    "triangles": 20462,
+    "textureCount": 2,
+    "textureResolutions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "originalBytes": 1904700,
+    "ktx2Bytes": 1946508,
+    "sourceSha256": "7c1494ec8aadf97e37e0a567bd5f446be394e4ff2fa02a67c7b8a9ecd213478a",
+    "ktx2Sha256": "af32d851912dc818c5da9eeb33c5564e337a4d39cb435619a9a5b0c0011612e8",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666",
+    "displayName": "Survivor Jake"
+  },
+  {
+    "assetId": "character_patient_v1",
+    "category": "characters",
+    "originalUrl": "assets/models/characters/character_patient_v1/f661666a7eff7ada3bab4fd976321eff77f52829ca116831155cc7251ead618c.glb",
+    "ktx2Url": "assets/models-ktx2/characters/character_patient_v1/8f687810594c2077d4824ce9bf42cd59a65c31111f9958b6337653726bca74f7.glb",
+    "triangles": 20462,
+    "textureCount": 2,
+    "textureResolutions": [
+      [
+        1024,
+        1024
+      ]
+    ],
+    "originalBytes": 2266576,
+    "ktx2Bytes": 1958096,
+    "sourceSha256": "f661666a7eff7ada3bab4fd976321eff77f52829ca116831155cc7251ead618c",
+    "ktx2Sha256": "8f687810594c2077d4824ce9bf42cd59a65c31111f9958b6337653726bca74f7",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "cable_duct_m010",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/cable_duct_m010/b4f21638ccca03b0a39070711ae02b6ff835053cf100377576200eca86e650f2.glb",
+    "ktx2Url": "assets/models-ktx2/medical/cable_duct_m010/b4f21638ccca03b0a39070711ae02b6ff835053cf100377576200eca86e650f2.glb",
+    "triangles": 48,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 7060,
+    "ktx2Bytes": 7060,
+    "sourceSha256": "b4f21638ccca03b0a39070711ae02b6ff835053cf100377576200eca86e650f2",
+    "ktx2Sha256": "b4f21638ccca03b0a39070711ae02b6ff835053cf100377576200eca86e650f2",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "electrical_panel_m004",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/electrical_panel_m004/d3b6618249b9a74cac11b35f715b164e3c9d2858fd79d4e451641b420aee341f.glb",
+    "ktx2Url": "assets/models-ktx2/medical/electrical_panel_m004/d3b6618249b9a74cac11b35f715b164e3c9d2858fd79d4e451641b420aee341f.glb",
+    "triangles": 924,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 102808,
+    "ktx2Bytes": 102808,
+    "sourceSha256": "d3b6618249b9a74cac11b35f715b164e3c9d2858fd79d4e451641b420aee341f",
+    "ktx2Sha256": "d3b6618249b9a74cac11b35f715b164e3c9d2858fd79d4e451641b420aee341f",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "iv_stand_m007",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/iv_stand_m007/8b6931490c4535a34d6756a4a94fb2abf3ea4985d98041c45a96ad0be973fbee.glb",
+    "ktx2Url": "assets/models-ktx2/medical/iv_stand_m007/8b6931490c4535a34d6756a4a94fb2abf3ea4985d98041c45a96ad0be973fbee.glb",
+    "triangles": 2316,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 86144,
+    "ktx2Bytes": 86144,
+    "sourceSha256": "8b6931490c4535a34d6756a4a94fb2abf3ea4985d98041c45a96ad0be973fbee",
+    "ktx2Sha256": "8b6931490c4535a34d6756a4a94fb2abf3ea4985d98041c45a96ad0be973fbee",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "medical_bedside_cabinet_m005",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/medical_bedside_cabinet_m005/c1555974b2e1ea0db7c6d6cf572cf116e698c1e7e93df0240b5c025e106a8cd3.glb",
+    "ktx2Url": "assets/models-ktx2/medical/medical_bedside_cabinet_m005/c1555974b2e1ea0db7c6d6cf572cf116e698c1e7e93df0240b5c025e106a8cd3.glb",
+    "triangles": 336,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 29284,
+    "ktx2Bytes": 29284,
+    "sourceSha256": "c1555974b2e1ea0db7c6d6cf572cf116e698c1e7e93df0240b5c025e106a8cd3",
+    "ktx2Sha256": "c1555974b2e1ea0db7c6d6cf572cf116e698c1e7e93df0240b5c025e106a8cd3",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "medical_supply_cabinet_m006",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/medical_supply_cabinet_m006/69cde1749613680c6d402e068142dbb1098df6b77b45cc0548c092f9bd7f36ef.glb",
+    "ktx2Url": "assets/models-ktx2/medical/medical_supply_cabinet_m006/69cde1749613680c6d402e068142dbb1098df6b77b45cc0548c092f9bd7f36ef.glb",
+    "triangles": 348,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 45600,
+    "ktx2Bytes": 45600,
+    "sourceSha256": "69cde1749613680c6d402e068142dbb1098df6b77b45cc0548c092f9bd7f36ef",
+    "ktx2Sha256": "69cde1749613680c6d402e068142dbb1098df6b77b45cc0548c092f9bd7f36ef",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "medical_trolley_m008",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/medical_trolley_m008/a0961f2ccd0dac766dfedeebb7fd5ba7692a8dc97487de2367886628c689f5cd.glb",
+    "ktx2Url": "assets/models-ktx2/medical/medical_trolley_m008/a0961f2ccd0dac766dfedeebb7fd5ba7692a8dc97487de2367886628c689f5cd.glb",
+    "triangles": 1236,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 70028,
+    "ktx2Bytes": 70028,
+    "sourceSha256": "a0961f2ccd0dac766dfedeebb7fd5ba7692a8dc97487de2367886628c689f5cd",
+    "ktx2Sha256": "a0961f2ccd0dac766dfedeebb7fd5ba7692a8dc97487de2367886628c689f5cd",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "wall_socket_m009",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/wall_socket_m009/23463de3607003534b8140cc91724d01042ba9f991eb96fde877fc37a19c0b7c.glb",
+    "ktx2Url": "assets/models-ktx2/medical/wall_socket_m009/23463de3607003534b8140cc91724d01042ba9f991eb96fde877fc37a19c0b7c.glb",
+    "triangles": 396,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 29720,
+    "ktx2Bytes": 29720,
+    "sourceSha256": "23463de3607003534b8140cc91724d01042ba9f991eb96fde877fc37a19c0b7c",
+    "ktx2Sha256": "23463de3607003534b8140cc91724d01042ba9f991eb96fde877fc37a19c0b7c",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "water_bottle_m011",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/water_bottle_m011/e8b3576124d916da055123cfc14680abb2e656aebf8a292be8fb43e7d4b3e574.glb",
+    "ktx2Url": "assets/models-ktx2/medical/water_bottle_m011/e8b3576124d916da055123cfc14680abb2e656aebf8a292be8fb43e7d4b3e574.glb",
+    "triangles": 800,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 28796,
+    "ktx2Bytes": 28796,
+    "sourceSha256": "e8b3576124d916da055123cfc14680abb2e656aebf8a292be8fb43e7d4b3e574",
+    "ktx2Sha256": "e8b3576124d916da055123cfc14680abb2e656aebf8a292be8fb43e7d4b3e574",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "medical_bed_m001",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/medical_bed_m001/7ccaa822dfb53259a7dc21d537159fce9bc9c2c6a15ee1be75c2be37d38d31de.glb",
+    "ktx2Url": "assets/models-ktx2/medical/medical_bed_m001/7ccaa822dfb53259a7dc21d537159fce9bc9c2c6a15ee1be75c2be37d38d31de.glb",
+    "triangles": 3000,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 154896,
+    "ktx2Bytes": 154896,
+    "sourceSha256": "7ccaa822dfb53259a7dc21d537159fce9bc9c2c6a15ee1be75c2be37d38d31de",
+    "ktx2Sha256": "7ccaa822dfb53259a7dc21d537159fce9bc9c2c6a15ee1be75c2be37d38d31de",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "medical_monitor_m002",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/medical_monitor_m002/1fdfa969f1931f49813fc6454c90c59570c57208d116fd8e00388dae7044d1b8.glb",
+    "ktx2Url": "assets/models-ktx2/medical/medical_monitor_m002/1fdfa969f1931f49813fc6454c90c59570c57208d116fd8e00388dae7044d1b8.glb",
+    "triangles": 3240,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 125248,
+    "ktx2Bytes": 125248,
+    "sourceSha256": "1fdfa969f1931f49813fc6454c90c59570c57208d116fd8e00388dae7044d1b8",
+    "ktx2Sha256": "1fdfa969f1931f49813fc6454c90c59570c57208d116fd8e00388dae7044d1b8",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "vending_machine_m003",
+    "category": "medical",
+    "originalUrl": "assets/models/medical/vending_machine_m003/7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3.glb",
+    "ktx2Url": "assets/models-ktx2/medical/vending_machine_m003/7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3.glb",
+    "triangles": 74508,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 1698048,
+    "ktx2Bytes": 1698048,
+    "sourceSha256": "7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3",
+    "ktx2Sha256": "7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  }
+]

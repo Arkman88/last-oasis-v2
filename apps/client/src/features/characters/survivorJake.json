@@ -1,0 +1,53 @@
+{
+  "id": "survivor_jake",
+  "assetId": "survivor_jake",
+  "scale": 1.0588235294,
+  "orientationRadians": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "visualOffsetMeters": {
+    "x": 0,
+    "y": 0,
+    "z": 0
+  },
+  "transitionSeconds": 0.2,
+  "rootMotion": {
+    "node": "Hips",
+    "horizontalAxes": {
+      "x": true,
+      "y": false,
+      "z": true
+    }
+  },
+  "animations": {
+    "idle": {
+      "clip": "Idle",
+      "playbackSpeed": 1,
+      "groundOffsetMeters": 0.045134
+    },
+    "walk": {
+      "clip": "Walk",
+      "playbackSpeed": 1,
+      "referenceSpeedMetersPerSecond": 2,
+      "groundOffsetMeters": 0.087144
+    },
+    "run": {
+      "clip": "Run",
+      "playbackSpeed": 1,
+      "referenceSpeedMetersPerSecond": 3.5,
+      "groundOffsetMeters": 0.107598
+    },
+    "jump": {
+      "clip": "Jump",
+      "playbackSpeed": 1,
+      "groundOffsetMeters": 0.045134
+    },
+    "death": {
+      "clip": "Death",
+      "playbackSpeed": 1,
+      "groundOffsetMeters": 0.045134
+    }
+  }
+}

@@ -1,0 +1,66 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #131a20; color: #ecf0f3; font: 14px system-ui, sans-serif; }
+main, .viewport { position: relative; width: 100%; height: 100dvh; overflow: hidden; }
+canvas { display: block; outline: none; }
+.help, .error { position: absolute; left: 16px; right: 16px; padding: 10px; background: #131a20dd; pointer-events: none; }
+.help { bottom: 0; } .error { top: 0; color: #ffb4a8; }
+.diagnostics { position: absolute; top: 12px; right: 12px; padding: 12px; max-height: 80vh; max-width: 90vw; overflow: auto; background: #101820ee; font: 12px monospace; }
+.diagnostics pre { white-space: pre-wrap; } button { cursor: pointer; padding: 8px; }
+.editor-layout { display: grid; grid-template: auto minmax(0, 1fr) / 240px minmax(200px, 1fr) 280px; height: 100%; }
+.editor-toolbar { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 8px; border-bottom: 1px solid #43515c; background: #202b34; }
+.editor-toolbar strong { margin-right: 12px; }
+.editor-toolbar label { display: flex; align-items: center; gap: 4px; }
+.editor-tree, .editor-inspector { min-height: 0; overflow: auto; padding: 12px; background: #19242d; }
+.editor-tree { border-right: 1px solid #43515c; }
+.editor-inspector { border-left: 1px solid #43515c; }
+.editor-layout h2 { font-size: 15px; margin: 12px 0; }
+.editor-layout ul { list-style: none; margin: 8px 0; padding: 0; }
+.editor-layout li { margin-bottom: 5px; overflow-wrap: anywhere; }
+.editor-tree button { width: 100%; text-align: left; }
+.editor-layout button, .import-button { border: 1px solid #53616b; border-radius: 4px; background: #293944; color: inherit; }
+.editor-layout button[aria-pressed="true"] { background: #365b70; border-color: #83c7ee; }
+.editor-layout button:disabled { cursor: default; opacity: .45; }
+.editor-layout button:focus-visible, .editor-layout input:focus-visible { outline: 2px solid #83c7ee; outline-offset: 2px; }
+.editor-layout small { display: block; color: #b2c2cd; }
+.editor-viewport { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+.editor-viewport .viewport { height: 100%; }
+.editor-viewport .help { font-size: 12px; }
+.editor-inspector fieldset { margin: 16px 0; padding: 8px; border: 1px solid #53616b; }
+.transform-fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.transform-fields label { min-width: 0; }
+.transform-fields input { width: 100%; padding: 6px 2px; background: #101c25; border: 1px solid #53616b; color: inherit; }
+.object-id, .editor-message { overflow-wrap: anywhere; white-space: pre-wrap; }
+.editor-note { color: #b2c2cd; font-size: 12px; }
+.import-button { position: relative; padding: 8px; cursor: pointer; }
+.import-button input { width: 1px; height: 1px; opacity: 0; position: absolute; }
+.editor-layout ~ .error { z-index: 3; top: 100px; }
+@media (max-width: 1000px) { .editor-layout { grid-template-columns: 190px minmax(180px, 1fr) 230px; } }
+
+.room-field { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 8px 0; }
+.room-field input { width: 100px; min-width: 0; }
+
+.editor-actions { display: contents; }
+[inert] { opacity: .55; }
+
+.interaction-hud { position: absolute; inset: 0; pointer-events: none; }
+.interaction-crosshair { position: absolute; left: 50%; top: 50%; width: 5px; height: 5px; border-radius: 50%; background: #fff; box-shadow: 0 0 2px #000; transform: translate(-50%, -50%); }
+.interaction-prompt, .interaction-feedback { position: absolute; left: 50%; transform: translateX(-50%); max-width: 90%; padding: 8px 12px; background: #131a20dd; white-space: pre-line; text-align: center; }
+.interaction-prompt { top: calc(50% + 18px); }
+.interaction-feedback { bottom: 150px; }
+.interaction-inspector label { display: block; margin: 8px 0; }
+.interaction-inspector input:not([type="checkbox"]), .interaction-inspector select { width: 100%; }
+
+.inventory-ui { --slot-size: clamp(38px, 5vw, 54px); position: absolute; inset: 0; pointer-events: none; z-index: 2; }
+.hotbar { position: absolute; bottom: 54px; left: 50%; transform: translateX(-50%); display: flex; gap: 5px; pointer-events: auto; }
+.inventory-slot { position: relative; display: flex; align-items: center; justify-content: center; flex: 0 0 var(--slot-size); width: var(--slot-size); height: var(--slot-size); padding: 4px; color: #ecf0f3; background: #13212cbb; border: 1px solid #64727b88; border-radius: 2px; }
+.inventory-slot.selected { border-color: #e5f1f6; background: #364b58cc; }
+.inventory-slot:focus-visible { outline: 2px solid #a8d3e8; outline-offset: 2px; }
+.inventory-slot img { width: 80%; height: 80%; object-fit: contain; pointer-events: none; }
+.slot-number { position: absolute; top: 2px; left: 4px; font-size: 10px; color: #c6d2da; }
+.slot-count { position: absolute; bottom: 2px; right: 4px; font-size: 12px; text-shadow: 0 1px 2px #000; }
+.inventory-dialog { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: max-content; max-width: 95%; max-height: 80%; overflow: auto; padding: 14px; color: #ecf0f3; background: #101c25e8; pointer-events: auto; }
+.inventory-dialog h2 { margin: 0 0 10px; font-size: 14px; font-weight: 500; }
+.inventory-grid { display: grid; gap: 5px; }
+.inventory-help { width: 0; min-width: 100%; margin: 10px 0 0; font-size: 11px; line-height: 1.5; color: #b6c4cd; }
+.hotbar-name { position: absolute; bottom: 115px; left: 50%; transform: translateX(-50%); margin: 0; padding: 5px 10px; background: #101c25bb; font-size: 12px; }
+.inventory-ui[hidden], .inventory-dialog[hidden], .hotbar-name[hidden] { display: none; }

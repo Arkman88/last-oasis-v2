@@ -1,0 +1,13 @@
+[
+  {
+    "itemId": "water_bottle_m011",
+    "name": "Бутылка воды",
+    "description": "Бутылка питьевой воды. Использование расходует одну единицу.",
+    "category": "consumable",
+    "assetId": "water_bottle_m011",
+    "iconId": "water-bottle",
+    "maxStack": 5,
+    "actions": ["consume"],
+    "use": { "consumeCount": 1 }
+  }
+]

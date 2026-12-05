@@ -1,0 +1,9 @@
+{
+  "heightMeters": 1.8,
+  "radiusMeters": 0.3,
+  "speedMetersPerSecond": 2,
+  "runSpeedMetersPerSecond": 3.5,
+  "accelerationMetersPerSecondSquared": 14,
+  "turnSpeedRadiansPerSecond": 10,
+  "substepSeconds": 0.008333333333333333
+}

@@ -1,0 +1,1258 @@
+{
+  "mapId": "sector-a",
+  "ceilingHeightMeters": 4,
+  "wallThicknessMeters": 0.3,
+  "slabThicknessMeters": 0.2,
+  "spawn": {
+    "x": -8.3,
+    "y": 0,
+    "z": 9.5,
+    "headingRadians": 3.141592653589793
+  },
+  "streaming": {
+    "preloadRooms": 1,
+    "unloadDelaySeconds": 3,
+    "maxConcurrentLoads": 2
+  },
+  "rooms": [
+    {
+      "id": "main-corridor",
+      "size": [
+        6,
+        40
+      ],
+      "position": [
+        0,
+        -20
+      ],
+      "walls": [
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 3,
+              "height": 3.2
+            }
+          ]
+        },
+        {
+          "side": "west",
+          "openings": [
+            {
+              "offset": -13.7,
+              "width": 1.6,
+              "height": 2.5
+            },
+            {
+              "offset": -6.9,
+              "width": 2.4,
+              "height": 2.8
+            },
+            {
+              "offset": 2.4,
+              "width": 1.6,
+              "height": 2.5
+            },
+            {
+              "offset": 9.2,
+              "width": 2.4,
+              "height": 2.8
+            },
+            {
+              "offset": 15.5,
+              "width": 1.6,
+              "height": 2.5
+            }
+          ]
+        },
+        {
+          "side": "east",
+          "openings": [
+            {
+              "offset": -15.7,
+              "width": 1.6,
+              "height": 2.5
+            },
+            {
+              "offset": -9.9,
+              "width": 2.4,
+              "height": 2.8
+            },
+            {
+              "offset": -5.1,
+              "width": 2.4,
+              "height": 2.8
+            },
+            {
+              "offset": 2.2,
+              "width": 2.4,
+              "height": 2.8
+            },
+            {
+              "offset": 14.0,
+              "width": 1.6,
+              "height": 2.5
+            }
+          ]
+        }
+      ],
+      "heightMeters": 4.5
+    },
+    {
+      "id": "administration",
+      "size": [
+        14,
+        9
+      ],
+      "position": [
+        -10.3,
+        -4.5
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "side-corridor-west",
+      "size": [
+        14,
+        3
+      ],
+      "position": [
+        -10.3,
+        -10.8
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "canteen",
+      "size": [
+        14,
+        10
+      ],
+      "position": [
+        -10.3,
+        -17.6
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "server-room",
+      "size": [
+        14,
+        8
+      ],
+      "position": [
+        -10.3,
+        -26.9
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "security-post",
+      "size": [
+        14,
+        5
+      ],
+      "position": [
+        -10.3,
+        -33.7
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "residential-block",
+      "size": [
+        14,
+        12
+      ],
+      "position": [
+        10.3,
+        -6.0
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "size": [
+        14,
+        11
+      ],
+      "position": [
+        10.3,
+        -17.8
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "side-corridor-east",
+      "size": [
+        14,
+        3
+      ],
+      "position": [
+        10.3,
+        -25.1
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "size": [
+        14,
+        6
+      ],
+      "position": [
+        10.3,
+        -29.9
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "airlock-control",
+      "size": [
+        14,
+        5
+      ],
+      "position": [
+        10.3,
+        -35.7
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "airlock",
+      "size": [
+        12,
+        6
+      ],
+      "position": [
+        0,
+        -43.3
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 3.5,
+              "height": 3.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical-corridor-turn",
+      "size": [
+        6,
+        3
+      ],
+      "position": [
+        0,
+        1.8
+      ],
+      "walls": [
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 3,
+              "height": 3.2
+            }
+          ]
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "medical-corridor",
+      "size": [
+        10,
+        3
+      ],
+      "position": [
+        -8.3,
+        1.8
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "medical-bay",
+      "size": [
+        16,
+        8
+      ],
+      "position": [
+        -8.3,
+        7.6
+      ],
+      "walls": [
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1.6,
+              "height": 2.5
+            }
+          ]
+        },
+        {
+          "side": "east",
+          "openings": []
+        },
+        {
+          "side": "north",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1.6,
+              "height": 2.5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "treatment-room",
+      "size": [
+        16,
+        8
+      ],
+      "position": [
+        -24.6,
+        7.6
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": []
+        },
+        {
+          "side": "west",
+          "openings": []
+        }
+      ]
+    }
+  ],
+  "obstacles": [],
+  "models": [],
+  "lights": [
+    {
+      "id": "lamp-main-corridor-1",
+      "roomId": "main-corridor",
+      "type": "spot",
+      "position": [
+        0,
+        4.3,
+        -4
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 60,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": true
+    },
+    {
+      "id": "lamp-main-corridor-2",
+      "roomId": "main-corridor",
+      "type": "spot",
+      "position": [
+        0,
+        4.3,
+        -12
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 60,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-main-corridor-3",
+      "roomId": "main-corridor",
+      "type": "spot",
+      "position": [
+        0,
+        4.3,
+        -20
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 60,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-main-corridor-4",
+      "roomId": "main-corridor",
+      "type": "spot",
+      "position": [
+        0,
+        4.3,
+        -28
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 60,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-main-corridor-5",
+      "roomId": "main-corridor",
+      "type": "spot",
+      "position": [
+        0,
+        4.3,
+        -36
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 60,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-administration-1",
+      "roomId": "administration",
+      "type": "spot",
+      "position": [
+        -13.8,
+        3.8,
+        -4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-administration-2",
+      "roomId": "administration",
+      "type": "spot",
+      "position": [
+        -6.800000000000001,
+        3.8,
+        -4.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-side-corridor-west-1",
+      "roomId": "side-corridor-west",
+      "type": "spot",
+      "position": [
+        -13.8,
+        3.8,
+        -10.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-side-corridor-west-2",
+      "roomId": "side-corridor-west",
+      "type": "spot",
+      "position": [
+        -6.800000000000001,
+        3.8,
+        -10.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-canteen-1",
+      "roomId": "canteen",
+      "type": "spot",
+      "position": [
+        -13.8,
+        3.8,
+        -17.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-canteen-2",
+      "roomId": "canteen",
+      "type": "spot",
+      "position": [
+        -6.800000000000001,
+        3.8,
+        -17.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-server-room-1",
+      "roomId": "server-room",
+      "type": "spot",
+      "position": [
+        -13.8,
+        3.8,
+        -26.900000000000002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-server-room-2",
+      "roomId": "server-room",
+      "type": "spot",
+      "position": [
+        -6.800000000000001,
+        3.8,
+        -26.900000000000002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-security-post-1",
+      "roomId": "security-post",
+      "type": "spot",
+      "position": [
+        -13.8,
+        3.8,
+        -33.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-security-post-2",
+      "roomId": "security-post",
+      "type": "spot",
+      "position": [
+        -6.800000000000001,
+        3.8,
+        -33.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-residential-block-1",
+      "roomId": "residential-block",
+      "type": "spot",
+      "position": [
+        6.800000000000001,
+        3.8,
+        -6.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-residential-block-2",
+      "roomId": "residential-block",
+      "type": "spot",
+      "position": [
+        13.8,
+        3.8,
+        -6.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-storage-1",
+      "roomId": "storage",
+      "type": "spot",
+      "position": [
+        6.800000000000001,
+        3.8,
+        -17.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-storage-2",
+      "roomId": "storage",
+      "type": "spot",
+      "position": [
+        13.8,
+        3.8,
+        -17.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-side-corridor-east-1",
+      "roomId": "side-corridor-east",
+      "type": "spot",
+      "position": [
+        6.800000000000001,
+        3.8,
+        -25.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-side-corridor-east-2",
+      "roomId": "side-corridor-east",
+      "type": "spot",
+      "position": [
+        13.8,
+        3.8,
+        -25.1
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-workshop-1",
+      "roomId": "workshop",
+      "type": "spot",
+      "position": [
+        6.800000000000001,
+        3.8,
+        -29.900000000000002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-workshop-2",
+      "roomId": "workshop",
+      "type": "spot",
+      "position": [
+        13.8,
+        3.8,
+        -29.900000000000002
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-airlock-control-1",
+      "roomId": "airlock-control",
+      "type": "spot",
+      "position": [
+        6.800000000000001,
+        3.8,
+        -35.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-airlock-control-2",
+      "roomId": "airlock-control",
+      "type": "spot",
+      "position": [
+        13.8,
+        3.8,
+        -35.7
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-airlock-1",
+      "roomId": "airlock",
+      "type": "spot",
+      "position": [
+        -3.0,
+        3.8,
+        -43.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ff2820",
+      "intensity": 45,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-airlock-2",
+      "roomId": "airlock",
+      "type": "spot",
+      "position": [
+        3.0,
+        3.8,
+        -43.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ff2820",
+      "intensity": 45,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-medical-corridor-turn-1",
+      "roomId": "medical-corridor-turn",
+      "type": "spot",
+      "position": [
+        0,
+        3.8,
+        1.7999999999999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-medical-corridor-1",
+      "roomId": "medical-corridor",
+      "type": "spot",
+      "position": [
+        -10.8,
+        3.8,
+        1.7999999999999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-medical-corridor-2",
+      "roomId": "medical-corridor",
+      "type": "spot",
+      "position": [
+        -5.800000000000001,
+        3.8,
+        1.7999999999999998
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#e4e8ed",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-medical-bay-1",
+      "roomId": "medical-bay",
+      "type": "spot",
+      "position": [
+        -12.3,
+        3.8,
+        7.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": true
+    },
+    {
+      "id": "lamp-medical-bay-2",
+      "roomId": "medical-bay",
+      "type": "spot",
+      "position": [
+        -4.300000000000001,
+        3.8,
+        7.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-treatment-room-1",
+      "roomId": "treatment-room",
+      "type": "spot",
+      "position": [
+        -28.6,
+        3.8,
+        7.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    },
+    {
+      "id": "lamp-treatment-room-2",
+      "roomId": "treatment-room",
+      "type": "spot",
+      "position": [
+        -20.6,
+        3.8,
+        7.6
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffffff",
+      "intensity": 48,
+      "distance": 10,
+      "angle": 1.15,
+      "penumbra": 0.5,
+      "enabled": true,
+      "castShadow": false
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "last-oasis-v2",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24.4.1 <25"
+  },
+  "scripts": {
+    "dev": "pnpm --filter @last-oasis-v2/client dev",
+    "typecheck": "pnpm -r typecheck",
+    "build": "pnpm -r build"
+  }
+}

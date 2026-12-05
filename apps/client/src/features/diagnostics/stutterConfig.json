@@ -1,0 +1,12 @@
+{
+  "windowMilliseconds": 30000,
+  "frameCapacity": 32768,
+  "measurementCapacity": 2048,
+  "roomEventCapacity": 20,
+  "longTaskCapacity": 256,
+  "slowFrameLimit": 20,
+  "snapshotIntervalMilliseconds": 1000,
+  "cpuTimingCapacity": 131072,
+  "correlatedCpuLimit": 256,
+  "stateEventCapacity": 128
+}

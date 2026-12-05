@@ -1,0 +1,35 @@
+{
+  "concrete_wall_aged": {
+    "label": "Состаренный бетон",
+    "baseColor": "assets/surfaces/concrete_wall_aged_base.ktx2",
+    "normalMap": "assets/surfaces/concrete_wall_aged_normal.ktx2",
+    "ormTexture": "assets/surfaces/concrete_wall_aged_orm.ktx2",
+    "roughness": 1,
+    "metalness": 0,
+    "repeatMeters": 2,
+    "tint": "#e1e0d7",
+    "normalStrength": 0.45
+  },
+  "concrete_floor_worn": {
+    "label": "Изношенный промышленный пол",
+    "baseColor": "assets/surfaces/concrete_floor_worn_base.ktx2",
+    "normalMap": "assets/surfaces/concrete_floor_worn_normal.ktx2",
+    "ormTexture": "assets/surfaces/concrete_floor_worn_orm.ktx2",
+    "roughness": 1,
+    "metalness": 0,
+    "repeatMeters": 2,
+    "tint": "#cdd0ce",
+    "normalStrength": 0.35
+  },
+  "concrete_ceiling_aged": {
+    "label": "Тёмный бетон потолка",
+    "baseColor": "assets/surfaces/concrete_ceiling_aged_base.ktx2",
+    "normalMap": "assets/surfaces/concrete_ceiling_aged_normal.ktx2",
+    "ormTexture": "assets/surfaces/concrete_ceiling_aged_orm.ktx2",
+    "roughness": 1,
+    "metalness": 0,
+    "repeatMeters": 2,
+    "tint": "#bfc6c4",
+    "normalStrength": 0.4
+  }
+}

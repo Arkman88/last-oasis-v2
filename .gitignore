@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.vite/
+.cache/
+coverage/
+
+.DS_Store
+*.log
+*.blend1
+
+.env
+.env.*
+!.env.example
