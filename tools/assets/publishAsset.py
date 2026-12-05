@@ -125,6 +125,9 @@ def publish(args):
                 'sourceSha256': source_hash, 'ktx2Sha256': optimized_hash,
                 'publisherPolicySha256': policy_hash,
             }
+            if textured is False:
+                for key in ('ktx2Url', 'ktx2Bytes', 'ktx2Sha256'):
+                    definition.pop(key, None)
             if args.name is not None:
                 definition['displayName'] = args.name
             if args.preview is not None:
@@ -133,7 +136,9 @@ def publish(args):
             if existing is None:
                 updated.append(definition)
             next_manifest = (dumps(updated, ensure_ascii=False, indent=2) + '\n').encode()
-            artifacts = [(PUBLIC / original_url, original.bytes), (PUBLIC / optimized_url, encoded_bytes)]
+            artifacts = [(PUBLIC / original_url, original.bytes)]
+            if textured:
+                artifacts.append((PUBLIC / optimized_url, encoded_bytes))
 
             if MANIFEST.read_bytes() != manifest_bytes:
                 raise RuntimeError('Manifest changed during publication; retry against the current version')
@@ -142,7 +147,7 @@ def publish(args):
                     raise ValueError('Output escapes the V2 public asset directory')
             with assetStage('Обновление manifest'):
                 AssetPublication(ROOT, MANIFEST).commit(next_manifest, artifacts)
-            print(dumps({'assetId': args.asset_id, 'originalBytes': len(original.bytes), 'ktx2Bytes': len(encoded_bytes), 'conversion': 'cached' if reused else 'converted' if textured else 'not-needed', 'KHR_texture_basisu': textured, 'originalUrl': original_url, 'ktx2Url': optimized_url}, indent=2))
+            print(dumps({'assetId': args.asset_id, 'originalBytes': len(original.bytes), 'ktx2Bytes': len(encoded_bytes) if textured else None, 'conversion': 'cached' if reused else 'converted' if textured else 'not-needed', 'KHR_texture_basisu': textured, 'originalUrl': original_url, 'ktx2Url': optimized_url if textured else None}, indent=2))
 
 
 def main():

@@ -9,6 +9,7 @@ type Entry = { state: RoomLifecycle; lastNeededSeconds: number; generation: numb
 type Position = { x: number; y: number; z: number }
 type Input = {
   data: MapDescription
+  visibleConnections: (connections: readonly RoomConnection[]) => readonly RoomConnection[]
   timeline: FrameStutterDiagnostics
   synchronize: (residentIds: ReadonlySet<string>, blocked: readonly RoomConnection[], unreadyRoomIds: ReadonlySet<string>) => void
   ready: (roomId: string) => Promise<void>
@@ -22,6 +23,7 @@ export class RoomManager {
   private readonly timeline: FrameStutterDiagnostics
   private readonly data: MapDescription
   private readonly synchronize: Input['synchronize']
+  private readonly visibleConnections: Input['visibleConnections']
   private readonly ready: Input['ready']
   private readonly onError: Input['onError']
   private readonly errors = new Map<string, string>()
@@ -35,9 +37,10 @@ export class RoomManager {
   private lastPolicySeconds = -Infinity
   private position: Position
 
-  constructor({ data, synchronize, ready, onError, timeline }: Input) {
+  constructor({ data, synchronize, ready, onError, timeline, visibleConnections }: Input) {
     const graphStarted = performance.now()
 
+    this.visibleConnections = visibleConnections
     this.timeline = timeline
     this.data = data
     this.synchronize = synchronize
@@ -60,7 +63,7 @@ export class RoomManager {
     this.synchronize(resident, blocked, unreadyRoomIds)
   }
 
-  private isReady(id: string) {
+  isReady(id: string) {
     const entry = this.entries.get(id)
 
     return entry?.state === 'loaded' || entry?.state === 'active'
@@ -179,10 +182,10 @@ export class RoomManager {
         for (const id of neighbors) {
           required.add(id)
         }
-        for (const id of getVisibleRooms({ currentRoomId, x: position.x, z: position.z, connections: this.connections })) {
+        for (const id of getVisibleRooms({ currentRoomId, x: position.x, z: position.z, connections: this.visibleConnections(this.connections) })) {
           required.add(id)
         }
-        for (const id of getVisibleRooms({ currentRoomId: viewpointRoomId, x: viewpoint.x, z: viewpoint.z, connections: this.connections })) {
+        for (const id of getVisibleRooms({ currentRoomId: viewpointRoomId, x: viewpoint.x, z: viewpoint.z, connections: this.visibleConnections(this.connections) })) {
           required.add(id)
         }
         {

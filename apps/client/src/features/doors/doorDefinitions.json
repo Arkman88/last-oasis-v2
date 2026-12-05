@@ -1,0 +1,409 @@
+[
+  {
+    "id": "swing",
+    "name": "Распашная",
+    "assetId": "door_swing_d001",
+    "openingWidthMeters": 1,
+    "openingHeightMeters": 2.2,
+    "openingSeconds": 0.8,
+    "closingSeconds": 1,
+    "requiresPower": false,
+    "opaque": true,
+    "leaves": [
+      {
+        "nodeName": "Hinge_L",
+        "motion": "rotate",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "direction": 1,
+        "travel": 1.5707963267948966,
+        "closedPosition": [
+          -0.5,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            0.5,
+            1.1,
+            0
+          ],
+          "size": [
+            0.974,
+            2.165,
+            0.07
+          ]
+        },
+        "jambClearanceMeters": 0.16
+      }
+    ],
+    "frame": [
+      {
+        "center": [
+          -0.55,
+          1.1,
+          0
+        ],
+        "size": [
+          0.1,
+          2.2,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0.55,
+          1.1,
+          0
+        ],
+        "size": [
+          0.1,
+          2.2,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.25,
+          0
+        ],
+        "size": [
+          1.2,
+          0.1,
+          0.22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sliding",
+    "name": "Раздвижная",
+    "assetId": "door_sliding_d002",
+    "openingWidthMeters": 1.8,
+    "openingHeightMeters": 2.3,
+    "openingSeconds": 1.2,
+    "closingSeconds": 1.5,
+    "requiresPower": true,
+    "opaque": true,
+    "leaves": [
+      {
+        "nodeName": "Slide_L",
+        "motion": "translate",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "direction": -1,
+        "travel": 0.92,
+        "closedPosition": [
+          -0.9,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            0.45,
+            1.15,
+            0
+          ],
+          "size": [
+            0.874,
+            2.2649999999999997,
+            0.12
+          ]
+        },
+        "jambClearanceMeters": 0
+      },
+      {
+        "nodeName": "Slide_R",
+        "motion": "translate",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "direction": 1,
+        "travel": 0.92,
+        "closedPosition": [
+          0.9,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            -0.45,
+            1.15,
+            0
+          ],
+          "size": [
+            0.874,
+            2.2649999999999997,
+            0.12
+          ]
+        },
+        "jambClearanceMeters": 0
+      }
+    ],
+    "frame": [
+      {
+        "center": [
+          -0.9500000000000001,
+          1.15,
+          0
+        ],
+        "size": [
+          0.1,
+          2.3,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0.9500000000000001,
+          1.15,
+          0
+        ],
+        "size": [
+          0.1,
+          2.3,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.3499999999999996,
+          0
+        ],
+        "size": [
+          2.0,
+          0.1,
+          0.22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "technical",
+    "name": "Двухстворчатая распашная",
+    "assetId": "door_technical_d003",
+    "openingWidthMeters": 2,
+    "openingHeightMeters": 2.4,
+    "openingSeconds": 0.8,
+    "closingSeconds": 1,
+    "requiresPower": false,
+    "opaque": true,
+    "leaves": [
+      {
+        "nodeName": "Hinge_L",
+        "motion": "rotate",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "direction": 1,
+        "travel": 1.5707963267948966,
+        "closedPosition": [
+          -1.0,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            0.5,
+            1.2,
+            0
+          ],
+          "size": [
+            0.974,
+            2.3649999999999998,
+            0.12
+          ]
+        },
+        "jambClearanceMeters": 0.16
+      },
+      {
+        "nodeName": "Hinge_R",
+        "motion": "rotate",
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "direction": -1,
+        "travel": 1.5707963267948966,
+        "closedPosition": [
+          1.0,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            -0.5,
+            1.2,
+            0
+          ],
+          "size": [
+            0.974,
+            2.3649999999999998,
+            0.12
+          ]
+        },
+        "jambClearanceMeters": 0.16
+      }
+    ],
+    "frame": [
+      {
+        "center": [
+          -1.05,
+          1.2,
+          0
+        ],
+        "size": [
+          0.1,
+          2.4,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          1.05,
+          1.2,
+          0
+        ],
+        "size": [
+          0.1,
+          2.4,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.4499999999999997,
+          0
+        ],
+        "size": [
+          2.2,
+          0.1,
+          0.22
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bulkhead",
+    "name": "Герметичная секторная",
+    "assetId": "door_bulkhead_d004",
+    "openingWidthMeters": 3,
+    "openingHeightMeters": 2.8,
+    "openingSeconds": 1.2,
+    "closingSeconds": 1.5,
+    "requiresPower": true,
+    "opaque": true,
+    "leaves": [
+      {
+        "nodeName": "Slide_L",
+        "motion": "translate",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "direction": -1,
+        "travel": 1.52,
+        "closedPosition": [
+          -1.5,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            0.75,
+            1.4,
+            0
+          ],
+          "size": [
+            1.474,
+            2.7649999999999997,
+            0.2
+          ]
+        },
+        "jambClearanceMeters": 0
+      },
+      {
+        "nodeName": "Slide_R",
+        "motion": "translate",
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "direction": 1,
+        "travel": 1.52,
+        "closedPosition": [
+          1.5,
+          0,
+          0
+        ],
+        "collider": {
+          "center": [
+            -0.75,
+            1.4,
+            0
+          ],
+          "size": [
+            1.474,
+            2.7649999999999997,
+            0.2
+          ]
+        },
+        "jambClearanceMeters": 0
+      }
+    ],
+    "frame": [
+      {
+        "center": [
+          -1.55,
+          1.4,
+          0
+        ],
+        "size": [
+          0.1,
+          2.8,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          1.55,
+          1.4,
+          0
+        ],
+        "size": [
+          0.1,
+          2.8,
+          0.22
+        ]
+      },
+      {
+        "center": [
+          0,
+          2.8499999999999996,
+          0
+        ],
+        "size": [
+          3.2,
+          0.1,
+          0.22
+        ]
+      }
+    ]
+  }
+]

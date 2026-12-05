@@ -1,5 +1,6 @@
 import { Box3, Vector3 } from 'three'
 
+import { createDoorWorld } from '../doors/createDoorWorld'
 import { type FrameStutterDiagnostics } from '../diagnostics/FrameStutterDiagnostics'
 import { type AssetManager } from '../assets/AssetManager'
 import { collectAssetResources } from '../assets/collectAssetResources'
@@ -27,6 +28,10 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
   let data = initialData
   let play = initialPlay
   let manager: RoomManager
+  const doors = createDoorWorld({
+    ...map, assets, onError,
+    roomsReady: ({ fromRoomId, toRoomId }) => manager.isReady(fromRoomId) && manager.isReady(toRoomId),
+  })
   let signature = ''
   const readinessBarriers: ReadinessBarrier[] = []
   let retainedIds = new Set<string>()
@@ -60,6 +65,7 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
         obstacles: data.obstacles.filter(included),
         lights: lightDefinitions,
       })
+      doors.synchronize(effectiveIds)
       map.lighting.setResidentRooms(effectiveIds)
       barrierCreationStarted = performance.now()
       readinessBarriers.length = 0
@@ -96,15 +102,17 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
     data,
     onError,
     timeline,
-    ready: roomId => map.ready([...(data.models ?? []), ...map.worldState.getDroppedItems()].filter(entity => {
+    visibleConnections: doors.visibleConnections,
+    ready: roomId => Promise.all([doors.ready(roomId), map.ready([...(data.models ?? []), ...map.worldState.getDroppedItems()].filter(entity => {
       const owner = getEntityRoomId({ data, entity })
 
       return owner === undefined || owner === roomId
-    }).map(({ id }) => id), [roomId]),
+    }).map(({ id }) => id), [roomId])]).then(() => undefined),
     synchronize: synchronizeRooms,
   })
   const setPlay = (next: boolean) => {
     play = next
+    doors.setPlay(next)
     selectionElapsedSeconds = Infinity
     lightRoomId = undefined
     map.lighting.setRuntime(next)
@@ -122,9 +130,11 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
     manager.dispose()
     replacing = false
     if (changedMap) {
+      doors.dispose()
       map.worldState.clear()
     }
     data = next
+    doors.update(data)
     lightDefinitions = (data.lights ?? []).map(entity => {
       const roomId = getEntityRoomId({ data, entity })
 
@@ -140,6 +150,7 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
   }
   const dispose = () => {
     manager.dispose()
+    doors.dispose()
     map.dispose()
   }
   const getRoomDiagnostics = (includeResourceAudit = false) => {
@@ -178,6 +189,7 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
 
     return {
       ...diagnostics,
+      doorSystem: doors.getDiagnostics(),
       loadedRoomResources,
       loadedRoomColliders: entityIds.reduce((sum, id) => sum + map.getEntityColliderCount(id), 0),
       residentResources,
@@ -188,18 +200,22 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
   }
 
   const tick = (position: Position, deltaSeconds: number, viewpoint: Position = position) => {
+    const doorUpdateStarted = performance.now()
+
+    doors.tick(position, deltaSeconds)
+    timeline.recordCpuTiming('door-update', doorUpdateStarted)
     manager.update(position, deltaSeconds, viewpoint)
     selectionElapsedSeconds += deltaSeconds
     if (play && selectionElapsedSeconds >= lightingConfig.selectionIntervalSeconds) {
       const currentRoomId = findRoomId({ rooms: data.rooms, ...position, ceilingHeightMeters: data.ceilingHeightMeters }) ?? lightRoomId
       const neighborRoomIds = new Set<string>()
       const viewpointRoomId = findRoomId({ rooms: data.rooms, x: viewpoint.x, y: 0, z: viewpoint.z, ceilingHeightMeters: data.ceilingHeightMeters }) ?? currentRoomId
-      const visibleRoomIds = currentRoomId === undefined ? new Set<string>() : getVisibleRooms({ currentRoomId, x: position.x, z: position.z, connections: manager.connections })
+      const visibleRoomIds = currentRoomId === undefined ? new Set<string>() : getVisibleRooms({ currentRoomId, x: position.x, z: position.z, connections: doors.visibleConnections(manager.connections) })
 
       selectionElapsedSeconds = 0
       lightRoomId = currentRoomId
       if (viewpointRoomId !== undefined) {
-        for (const id of getVisibleRooms({ currentRoomId: viewpointRoomId, x: viewpoint.x, z: viewpoint.z, connections: manager.connections })) {
+        for (const id of getVisibleRooms({ currentRoomId: viewpointRoomId, x: viewpoint.x, z: viewpoint.z, connections: doors.visibleConnections(manager.connections) })) {
           visibleRoomIds.add(id)
         }
       }
@@ -216,8 +232,10 @@ export const createRoomWorld = (initialData: MapDescription, { assets, onError, 
     map.lighting.tick(deltaSeconds)
   }
 
+  doors.update(initialData)
+  doors.setPlay(initialPlay)
   map.lighting.setRuntime(initialPlay)
   manager = createManager()
   manager.setPlay(initialPlay)
-  return { ...map, refreshItems, getRoomId: (position: Position) => findRoomId({ rooms: data.rooms, ...position, ceilingHeightMeters: data.ceilingHeightMeters }), update, dispose, setPlay, getRoomDiagnostics, tick, canMove: () => manager.canMove() }
+  return { ...map, previewDoor: doors.preview, refreshItems, getRoomId: (position: Position) => findRoomId({ rooms: data.rooms, ...position, ceilingHeightMeters: data.ceilingHeightMeters }), update, dispose, setPlay, getRoomDiagnostics, tick, canMove: () => manager.canMove() }
 }

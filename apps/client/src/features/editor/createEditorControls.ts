@@ -47,7 +47,8 @@ export const createEditorControls = ({ canvas, camera, scene, document, getMap }
     const runtime = getMap()
     const light = data.lights?.find(({ id }) => id === selectedId)
     const isRoom = data.rooms.some(({ id }) => id === selectedId)
-    const object = selectedId === null || isRoom ? undefined : runtime?.objects.get(selectedId)
+    const isDoor = data.doors?.some(({ id }) => id === selectedId) ?? false
+    const object = selectedId === null || isRoom || isDoor ? undefined : runtime?.objects.get(selectedId)
 
     spawnMarker.position.set(data.spawn.x, data.spawn.y, data.spawn.z)
     if (topView !== topViewActive) {

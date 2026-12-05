@@ -8,6 +8,9 @@ export const createThirdPersonCamera = () => {
   const desired = new Vector3()
   const offset = new Vector3()
   const forward = new Vector3()
+  const lookTarget = new Vector3()
+  const right = new Vector3()
+  const aimForward = new Vector3()
   let yaw = config.initialYawRadians
   let pitch = config.initialPitchRadians
   let initialized = false
@@ -23,8 +26,8 @@ export const createThirdPersonCamera = () => {
     anchor.copy(position)
     anchor.y += config.targetHeightMeters
     offset.set(Math.sin(yaw) * Math.cos(pitch), Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)).multiplyScalar(config.distanceMeters)
-    offset.x += Math.cos(yaw) * config.shoulderMeters
-    offset.z -= Math.sin(yaw) * config.shoulderMeters
+    right.set(Math.cos(yaw), 0, -Math.sin(yaw))
+    offset.addScaledVector(right, config.shoulderMeters)
     desired.copy(anchor).add(offset)
     if (initialized) {
       desired.lerpVectors(camera.position, desired, blend)
@@ -34,7 +37,11 @@ export const createThirdPersonCamera = () => {
     safeDistance = collision?.distance(anchor, desired) ?? anchor.distanceTo(desired)
     offset.subVectors(desired, anchor).normalize().multiplyScalar(safeDistance)
     camera.position.copy(anchor).add(offset)
-    camera.lookAt(anchor)
+    // Look into the space ahead of the character, not at the shoulder plane.
+    aimForward.set(-Math.sin(yaw) * Math.cos(pitch), -Math.sin(pitch), -Math.cos(yaw) * Math.cos(pitch))
+    lookTarget.copy(anchor).addScaledVector(right, config.targetShoulderMeters)
+      .addScaledVector(aimForward, config.lookAheadMeters)
+    camera.lookAt(lookTarget)
     initialized = true
   }
   const snap = (position: Vector3, headingRadians?: number) => {

@@ -1,3 +1,4 @@
+import { type AirlockDefinition, type DoorDefinition, type DoorInstance } from '../doors/doorTypes'
 import { type SurfaceMaterialId } from '../surfaces/surfaceMaterials'
 import { type MapLight } from '../lighting/MapLight'
 import { type RoomConnection } from '../rooms/buildRoomGraph'
@@ -6,6 +7,9 @@ import { type MapModel } from './MapModel'
 
 // Content contract: dimensions and positions are in meters, with axis-aligned walls.
 export type MapDescription = {
+  readonly doorDefinitions?: readonly DoorDefinition[]
+  readonly doors?: readonly DoorInstance[]
+  readonly airlocks?: readonly AirlockDefinition[]
   readonly mapId?: string
   // When present, connections is the authoritative graph (including an empty graph).
   readonly connections?: readonly RoomConnection[]

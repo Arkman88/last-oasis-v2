@@ -230,5 +230,61 @@
     "sourceSha256": "7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3",
     "ktx2Sha256": "7689f3379f3012135d6c4d698f8ade8ce02f7f7d31356428607ac226567fa3b3",
     "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "door_swing_d001",
+    "category": "doors",
+    "originalUrl": "assets/models/doors/door_swing_d001/09fe7eb6fb48953bbcb7d440ce312957f8f513dfbdaf39916a04433f5dfb6ec9.glb",
+    "triangles": 144,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 19364,
+    "sourceSha256": "09fe7eb6fb48953bbcb7d440ce312957f8f513dfbdaf39916a04433f5dfb6ec9",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "door_sliding_d002",
+    "category": "doors",
+    "originalUrl": "assets/models/doors/door_sliding_d002/772449a57bf007a0d5a02b193bc45cd4dfa5486933b5bbae4f7eef289c68a7fa.glb",
+    "triangles": 264,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 34792,
+    "sourceSha256": "772449a57bf007a0d5a02b193bc45cd4dfa5486933b5bbae4f7eef289c68a7fa",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "door_technical_d003",
+    "category": "doors",
+    "originalUrl": "assets/models/doors/door_technical_d003/d9c0a067ffec41debca9e5cc80e7111c2f50075fac2ac3bfaf5982018c3db72c.glb",
+    "triangles": 972,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 86928,
+    "sourceSha256": "d9c0a067ffec41debca9e5cc80e7111c2f50075fac2ac3bfaf5982018c3db72c",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "door_bulkhead_d004",
+    "category": "doors",
+    "originalUrl": "assets/models/doors/door_bulkhead_d004/48d7f09bc66b2e17ee306d9bdce902a72440fb85b49f679a2ed4588bd9b72c63.glb",
+    "triangles": 5396,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 378116,
+    "sourceSha256": "48d7f09bc66b2e17ee306d9bdce902a72440fb85b49f679a2ed4588bd9b72c63",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666"
+  },
+  {
+    "assetId": "door_bulkhead_d004_v3",
+    "category": "doors",
+    "originalUrl": "assets/models/doors/door_bulkhead_d004_v3/db873a43c4dcc7475f9424b034435e1f69d8b08133125d8fd6ce61a2ce17022f.glb",
+    "triangles": 4436,
+    "textureCount": 0,
+    "textureResolutions": [],
+    "originalBytes": 344788,
+    "sourceSha256": "db873a43c4dcc7475f9424b034435e1f69d8b08133125d8fd6ce61a2ce17022f",
+    "publisherPolicySha256": "8abd2420bd2ba5b46dfc5aaebf9cd5457f90e85e6ebad19d2c1d38126ce23666",
+    "displayName": "DOOR-BULKHEAD-V3"
   }
 ]

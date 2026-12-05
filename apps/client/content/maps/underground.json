@@ -21,7 +21,13 @@
       "walls": [
         {
           "side": "north",
-          "openings": []
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1,
+              "height": 2.2
+            }
+          ]
         },
         {
           "side": "south",
@@ -322,6 +328,164 @@
               "height": 2.2
             }
           ]
+        }
+      ]
+    },
+    {
+      "id": "door-gallery-entry",
+      "size": [
+        6,
+        8
+      ],
+      "position": [
+        0,
+        -6.75
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 2,
+              "height": 2.4
+            }
+          ]
+        },
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1,
+              "height": 2.2
+            }
+          ]
+        },
+        {
+          "side": "west",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "door-gallery-swing",
+      "size": [
+        8,
+        8
+      ],
+      "position": [
+        0,
+        -15
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1.8,
+              "height": 2.3
+            }
+          ]
+        },
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 2,
+              "height": 2.4
+            }
+          ]
+        },
+        {
+          "side": "west",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "door-gallery-chamber",
+      "size": [
+        8,
+        8
+      ],
+      "position": [
+        0,
+        -23.25
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 3,
+              "height": 2.8
+            }
+          ]
+        },
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 1.8,
+              "height": 2.3
+            }
+          ]
+        },
+        {
+          "side": "west",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
+        }
+      ]
+    },
+    {
+      "id": "door-gallery-exit",
+      "size": [
+        8,
+        8
+      ],
+      "position": [
+        0,
+        -31.5
+      ],
+      "walls": [
+        {
+          "side": "north",
+          "openings": []
+        },
+        {
+          "side": "south",
+          "openings": [
+            {
+              "offset": 0,
+              "width": 3,
+              "height": 2.8
+            }
+          ]
+        },
+        {
+          "side": "west",
+          "openings": []
+        },
+        {
+          "side": "east",
+          "openings": []
         }
       ]
     }
@@ -1227,6 +1391,86 @@
       "enabled": true,
       "castShadow": false,
       "roomId": "archive"
+    },
+    {
+      "id": "lamp-door-gallery-entry",
+      "type": "point",
+      "position": [
+        0,
+        2.9,
+        -6.75
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffe8c2",
+      "intensity": 35,
+      "distance": 9,
+      "enabled": true,
+      "castShadow": false,
+      "roomId": "door-gallery-entry"
+    },
+    {
+      "id": "lamp-door-gallery-swing",
+      "type": "point",
+      "position": [
+        0,
+        2.9,
+        -15
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffe8c2",
+      "intensity": 35,
+      "distance": 9,
+      "enabled": true,
+      "castShadow": false,
+      "roomId": "door-gallery-swing"
+    },
+    {
+      "id": "lamp-door-gallery-chamber",
+      "type": "point",
+      "position": [
+        0,
+        2.9,
+        -23.25
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffe8c2",
+      "intensity": 35,
+      "distance": 9,
+      "enabled": true,
+      "castShadow": false,
+      "roomId": "door-gallery-chamber"
+    },
+    {
+      "id": "lamp-door-gallery-exit",
+      "type": "point",
+      "position": [
+        0,
+        2.9,
+        -31.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "color": "#ffe8c2",
+      "intensity": 35,
+      "distance": 9,
+      "enabled": true,
+      "castShadow": false,
+      "roomId": "door-gallery-exit"
     }
   ],
   "mapId": "underground-demo",
@@ -1234,5 +1478,110 @@
     "preloadRooms": 1,
     "unloadDelaySeconds": 3,
     "maxConcurrentLoads": 2
-  }
+  },
+  "doors": [
+    {
+      "id": "demo-door-swing",
+      "definitionId": "swing",
+      "connection": {
+        "fromRoomId": "start",
+        "toRoomId": "door-gallery-entry",
+        "portal": {
+          "axis": "z",
+          "coordinate": -2.625,
+          "start": -0.5,
+          "end": 0.5,
+          "height": 2.2
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "demo-door-technical",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "door-gallery-entry",
+        "toRoomId": "door-gallery-swing",
+        "portal": {
+          "axis": "z",
+          "coordinate": -10.875,
+          "start": -1.0,
+          "end": 1.0,
+          "height": 2.4
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "demo-door-sliding",
+      "definitionId": "sliding",
+      "connection": {
+        "fromRoomId": "door-gallery-swing",
+        "toRoomId": "door-gallery-chamber",
+        "portal": {
+          "axis": "z",
+          "coordinate": -19.125,
+          "start": -0.9,
+          "end": 0.9,
+          "height": 2.3
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "demo-door-bulkhead",
+      "definitionId": "bulkhead",
+      "connection": {
+        "fromRoomId": "door-gallery-chamber",
+        "toRoomId": "door-gallery-exit",
+        "portal": {
+          "axis": "z",
+          "coordinate": -27.375,
+          "start": -1.5,
+          "end": 1.5,
+          "height": 2.8
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    }
+  ],
+  "airlocks": [
+    {
+      "id": "demo-airlock",
+      "doorIds": [
+        "demo-door-sliding",
+        "demo-door-bulkhead"
+      ],
+      "chamberRoomId": "door-gallery-chamber",
+      "switchDelaySeconds": 1.5
+    }
+  ]
 }

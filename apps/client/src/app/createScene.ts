@@ -39,6 +39,7 @@ export const createScene = ({ container, onError, editor }: Input) => {
   let cameraInput: ReturnType<typeof createCameraInput> | undefined
   let diagnostics: ReturnType<typeof createPerformancePanel> | undefined
   let editorControls: ReturnType<typeof createEditorControls> | undefined
+  let unsubscribeDoorPreview: (() => void) | undefined
   let unsubscribeEditor: (() => void) | undefined
   let play = false
   let disposed = false
@@ -124,6 +125,7 @@ export const createScene = ({ container, onError, editor }: Input) => {
       document.removeEventListener('visibilitychange', resetClock)
       canvas.removeEventListener('webglcontextlost', onContextLost)
       unsubscribeEditor?.()
+      unsubscribeDoorPreview?.()
       editorControls?.dispose()
       cameraInput?.dispose()
       diagnostics?.dispose()
@@ -191,6 +193,7 @@ export const createScene = ({ container, onError, editor }: Input) => {
       }
 
       editorControls = createEditorControls({ canvas, camera: camera.camera, scene, document: editor, getMap: () => room })
+      unsubscribeDoorPreview = editor.subscribeDoorPreview(id => { room?.previewDoor(id) })
       unsubscribeEditor = editor.subscribe(rebuild)
       rebuild()
     } else {

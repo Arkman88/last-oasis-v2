@@ -1,8 +1,10 @@
 {
   "fovDegrees": 65,
   "distanceMeters": 3,
-  "targetHeightMeters": 1.5,
-  "shoulderMeters": 0.4,
+  "targetHeightMeters": 2,
+  "shoulderMeters": 0.65,
+  "targetShoulderMeters": 0.65,
+  "lookAheadMeters": 6,
   "nearMeters": 0.05,
   "farMeters": 160,
   "initialPitchRadians": 0.15,

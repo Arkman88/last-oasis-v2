@@ -1,8 +1,8 @@
 import config from './stutterConfig.json'
 
-export type CpuPhase = 'player-update' | 'camera-update' | 'renderer-render-cpu' | 'diagnostics-update' | 'diagnostics-refresh' | 'diagnostics-snapshot'
+export type CpuPhase = 'door-update' | 'player-update' | 'camera-update' | 'renderer-render-cpu' | 'diagnostics-update' | 'diagnostics-refresh' | 'diagnostics-snapshot'
 export type FrameInterval = { startMilliseconds: number; timestampMilliseconds: number }
-const PHASES: readonly CpuPhase[] = ['player-update', 'camera-update', 'renderer-render-cpu', 'diagnostics-update', 'diagnostics-refresh', 'diagnostics-snapshot']
+const PHASES: readonly CpuPhase[] = ['door-update', 'player-update', 'camera-update', 'renderer-render-cpu', 'diagnostics-update', 'diagnostics-refresh', 'diagnostics-snapshot']
 
 // Numeric storage avoids allocating a timing record for every subsystem on every frame.
 export class CpuTimingRing {

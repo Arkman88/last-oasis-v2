@@ -2,6 +2,7 @@
 body { margin: 0; background: #131a20; color: #ecf0f3; font: 14px system-ui, sans-serif; }
 main, .viewport { position: relative; width: 100%; height: 100dvh; overflow: hidden; }
 canvas { display: block; outline: none; }
+.viewport > canvas { width: 100%; height: 100%; }
 .help, .error { position: absolute; left: 16px; right: 16px; padding: 10px; background: #131a20dd; pointer-events: none; }
 .help { bottom: 0; } .error { top: 0; color: #ffb4a8; }
 .diagnostics { position: absolute; top: 12px; right: 12px; padding: 12px; max-height: 80vh; max-width: 90vw; overflow: auto; background: #101820ee; font: 12px monospace; }

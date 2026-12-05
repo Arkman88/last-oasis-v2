@@ -31,5 +31,27 @@
     "repeatMeters": 2,
     "tint": "#bfc6c4",
     "normalStrength": 0.4
+  },
+  "MAT-WALL-001": {
+    "label": "Brushed Concrete 04",
+    "baseColor": "assets/surfaces/polyhaven/brushed_concrete_04_diff_1k.jpg",
+    "normalMap": "assets/surfaces/polyhaven/brushed_concrete_04_nor_gl_1k.png",
+    "roughnessMap": "assets/surfaces/polyhaven/brushed_concrete_04_rough_1k.png",
+    "roughness": 1,
+    "metalness": 0,
+    "repeatMeters": 2,
+    "tint": "#ffffff",
+    "normalStrength": 0.8
+  },
+  "MAT-FLOOR-001": {
+    "label": "Gravel Embedded Concrete 02",
+    "baseColor": "assets/surfaces/polyhaven/gravel_embedded_concrete_02_diff_1k.jpg",
+    "normalMap": "assets/surfaces/polyhaven/gravel_embedded_concrete_02_nor_gl_1k.png",
+    "roughnessMap": "assets/surfaces/polyhaven/gravel_embedded_concrete_02_rough_1k.png",
+    "roughness": 1,
+    "metalness": 0,
+    "repeatMeters": 2,
+    "tint": "#ffffff",
+    "normalStrength": 0.8
   }
 }

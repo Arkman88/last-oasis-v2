@@ -1,0 +1,8 @@
+{
+  "colliderSlices": 8,
+  "sweepStepMeters": 0.01,
+  "sweepPaddingMeters": 0.005,
+  "actorClearanceMeters": 0.025,
+  "openingToleranceMeters": 0.02,
+  "transformTolerance": 0.0001
+}

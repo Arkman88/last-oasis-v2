@@ -1,3 +1,4 @@
+import { validateDoorContent } from '../doors/validateDoorContent'
 import { ITEM_CATALOG } from '../items/itemCatalog'
 import { validateInteractionDefinition } from './validateInteractionDefinition'
 import { SURFACE_MATERIALS } from '../surfaces/surfaceMaterials'
@@ -246,6 +247,9 @@ export const parseMapDocument = ({ text, assetIds }: Input): MapDescription => {
     }
   } else {
     errors.push('Карта: ожидается JSON-объект')
+  }
+  if (errors.length === 0 && isRecord(value)) {
+    errors.push(...validateDoorContent({ raw: value, data: value as MapDescription, assetIds, ids }))
   }
   if (errors.length === 0) {
     // Validated boundary: return the original object, preserving extension fields.

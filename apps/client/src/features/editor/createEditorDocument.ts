@@ -1,3 +1,5 @@
+import manifest from '../../../../../assets/manifest.json'
+import { type AirlockDefinition, type DoorInstance } from '../doors/doorTypes'
 import { ITEM_CATALOG } from '../items/itemCatalog'
 import { type ItemPlacement } from '../items/itemTypes'
 import { type InteractionDefinition } from '../interaction/interactionTypes'
@@ -9,6 +11,7 @@ import { getEditableObject } from './getEditableObject'
 import { type EditorMode, type EditorSnapshot, type ObjectTransform, type RoomDescription } from './editorTypes'
 
 export const createEditorDocument = (initialData: MapDescription) => {
+  const previewListeners = new Set<(id: string) => void>()
   const listeners = new Set<() => void>()
   const undoStack: MapDescription[] = []
   const redoStack: MapDescription[] = []
@@ -24,7 +27,7 @@ export const createEditorDocument = (initialData: MapDescription) => {
     }
   }
   const commit = (data: MapDescription, selectedId = snapshot.selectedId) => {
-    parseMapDocument({ text: JSON.stringify(data), assetIds: new Set(data.models?.map(({ assetId }) => assetId)) })
+    parseMapDocument({ text: JSON.stringify(data), assetIds: new Set(manifest.map(({ assetId }) => assetId)) })
     if (snapshot.play === false && JSON.stringify(data) !== JSON.stringify(snapshot.data)) {
       undoStack.push(snapshot.data)
       if (undoStack.length > 100) {
@@ -236,10 +239,38 @@ export const createEditorDocument = (initialData: MapDescription) => {
     listeners.add(listener)
     return () => { listeners.delete(listener) }
   }
+  const setDoor = (door: DoorInstance) => {
+    const { data } = snapshot
+    const others = (data.doors ?? []).filter(({ id }) => id !== door.id)
+
+    commit({ ...data, doors: [...others, door] }, door.id)
+  }
+  const removeDoor = (id: string) => {
+    const { data } = snapshot
+
+    commit({ ...data, doors: (data.doors ?? []).filter(door => door.id !== id), airlocks: (data.airlocks ?? []).filter(({ doorIds }) => doorIds.includes(id) === false) }, null)
+  }
+  const setAirlock = (airlock: AirlockDefinition) => {
+    const { data } = snapshot
+
+    commit({ ...data, airlocks: [...(data.airlocks ?? []).filter(({ id }) => id !== airlock.id), airlock] })
+  }
+  const removeAirlock = (id: string) => commit({ ...snapshot.data, airlocks: (snapshot.data.airlocks ?? []).filter(airlock => airlock.id !== id) })
+  const previewDoor = (id: string) => {
+    if (snapshot.play === false) {
+      for (const listener of previewListeners) {
+        listener(id)
+      }
+    }
+  }
+  const subscribeDoorPreview = (listener: (id: string) => void) => {
+    previewListeners.add(listener)
+    return () => { previewListeners.delete(listener) }
+  }
   const replace = (data: MapDescription) => commit(structuredClone(data), null)
   const getSnapshot = () => snapshot
 
-  return { setItem, setInteraction, setLight, addLight, setPlay, setWorkLight, subscribe, getSnapshot, select, setTransform, addModel, duplicate, remove, undo, redo, setMode, setSnap, setCeilingsVisible, setWallsVisible, setTopView, setRoom, addRoom, setSpawn, replace }
+  return { setDoor, removeDoor, setAirlock, removeAirlock, previewDoor, subscribeDoorPreview, setItem, setInteraction, setLight, addLight, setPlay, setWorkLight, subscribe, getSnapshot, select, setTransform, addModel, duplicate, remove, undo, redo, setMode, setSnap, setCeilingsVisible, setWallsVisible, setTopView, setRoom, addRoom, setSpawn, replace }
 }
 
 export type EditorDocument = ReturnType<typeof createEditorDocument>

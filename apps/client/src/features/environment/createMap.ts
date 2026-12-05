@@ -1,5 +1,6 @@
 import { Box3, BoxGeometry, Group, Mesh, MeshStandardMaterial, Vector3, type Object3D } from 'three'
 
+import { type RoomConnection } from '../rooms/buildRoomGraph'
 import { createLighting } from '../lighting/createLighting'
 import { type FrameStutterDiagnostics } from '../diagnostics/FrameStutterDiagnostics'
 import { getEntityRoomId } from '../rooms/getEntityRoomId'
@@ -52,6 +53,7 @@ export const createMap = (initialData: MapDescription, { assets, onError, timeli
     return () => undefined
   }
   let obstacleSignature = ''
+  let dataWallThickness = initialData.wallThicknessMeters
   const modelEntries = new Map<string, { signature: string; root: Group; colliders: Box3[]; objects: Map<string, Object3D>; instances: ReturnType<typeof createMapModels> }>()
   const dispose = () => {
     lighting.dispose()
@@ -80,6 +82,7 @@ export const createMap = (initialData: MapDescription, { assets, onError, timeli
     const modelIds = new Set(data.models?.map(({ id }) => id))
     let colliderListStarted = 0
 
+    dataWallThickness = Math.max(data.wallThicknessMeters, ...data.rooms.map(({ wallThicknessMeters }) => wallThicknessMeters ?? data.wallThicknessMeters))
     Object.assign(spawn, data.spawn)
     for (const [id, runtime] of rooms) {
       if (roomIds.has(id) === false) {
@@ -93,7 +96,8 @@ export const createMap = (initialData: MapDescription, { assets, onError, timeli
     }
     for (const room of data.rooms) {
       const { wallMaterialId, floorMaterialId, ceilingMaterialId } = room
-      const signature = JSON.stringify([room, data.ceilingHeightMeters, data.wallThicknessMeters, data.slabThicknessMeters])
+      const signature = JSON.stringify([room, data.ceilingHeightMeters, data.wallThicknessMeters, data.slabThicknessMeters,
+        data.doors?.filter(({ connection: { fromRoomId, toRoomId } }) => fromRoomId === room.id || toRoomId === room.id), data.doorDefinitions])
       const previous = rooms.get(room.id)
 
       if (previous?.signature !== signature) {
@@ -214,6 +218,23 @@ export const createMap = (initialData: MapDescription, { assets, onError, timeli
     assets.readySurfaces(roomIds.flatMap(id => rooms.get(id)?.surfaces.map(({ materialId }) => materialId) ?? [])),
   ]).then(() => undefined)
 
+  // Sliding leaves retract into the two host walls, not into props or other walls.
+  const pocketColliders = ({ fromRoomId, toRoomId, portal: { axis, coordinate } }: RoomConnection) => {
+    const result = new Set<Box3>()
+
+    for (const id of [fromRoomId, toRoomId]) {
+      for (const bounds of rooms.get(id)?.geometry.colliders ?? []) {
+        const thickness = bounds.max[axis] - bounds.min[axis]
+        const center = (bounds.max[axis] + bounds.min[axis]) / 2
+
+        if (thickness <= dataWallThickness * 2 + 0.001 && Math.abs(center - coordinate) <= dataWallThickness * 2 + 0.001) {
+          result.add(bounds)
+        }
+      }
+    }
+    return result
+  }
+
   const getEntityColliderCount = (id: string) => rooms.get(id)?.geometry.colliders.length
     ?? modelEntries.get(id)?.colliders.length
     ?? Number(obstaclePlacements.some(({ name }) => name === id))
@@ -222,7 +243,7 @@ export const createMap = (initialData: MapDescription, { assets, onError, timeli
   try {
     update(initialData)
 
-    return { interactions, interactionBindings, root, colliders, objects, ceilings, walls, spawn, lighting, worldState, ready, getEntityColliderCount, update, dispose }
+    return { pocketColliders, interactions, interactionBindings, root, colliders, objects, ceilings, walls, spawn, lighting, worldState, ready, getEntityColliderCount, update, dispose }
   } catch (cause) {
     dispose()
     throw cause

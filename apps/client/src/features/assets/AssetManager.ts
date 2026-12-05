@@ -226,7 +226,7 @@ export class AssetManager {
   getSurfaceMaterial(materialId: SurfaceMaterialId): MeshStandardMaterial {
     const cached = this.surfaceMaterials.get(materialId)
     const definition: SurfaceMaterialDefinition = SURFACE_MATERIALS[materialId]
-    const { baseColor, normalMap, ormTexture, roughness, metalness, repeatMeters, tint, normalStrength } = definition
+    const { baseColor, normalMap, ormTexture, roughnessMap, roughness, metalness, repeatMeters, tint, normalStrength } = definition
 
     if (this.disposed === false) {
       if (cached !== undefined) {
@@ -248,7 +248,7 @@ export class AssetManager {
             texture.wrapS = RepeatWrapping
             texture.wrapT = RepeatWrapping
             texture.repeat.set(1 / repeatMeters, 1 / repeatMeters)
-            // Normal and ORM channels are numeric data, independent of file metadata.
+            // Normal, roughness and ORM channels are numeric data, independent of file metadata.
             texture.colorSpace = color ? SRGBColorSpace : NoColorSpace
             texture.userData.performanceImageOrigin = url
             texture.needsUpdate = true
@@ -272,7 +272,7 @@ export class AssetManager {
       const material = new MeshStandardMaterial({
         name: materialId, color: tint, map: loadTexture(baseColor, true), normalMap: loadTexture(normalMap),
         normalScale: new Vector2(normalStrength, normalStrength), roughness, metalness,
-        aoMap: orm, roughnessMap: orm, metalnessMap: orm,
+        aoMap: orm, roughnessMap: roughnessMap === undefined ? orm : loadTexture(roughnessMap), metalnessMap: orm,
       })
 
       material.userData.surfaceMaterialId = materialId

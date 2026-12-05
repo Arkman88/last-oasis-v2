@@ -5,6 +5,7 @@ export type SurfaceMaterialDefinition = {
   baseColor: string
   normalMap: string
   ormTexture?: string
+  roughnessMap?: string
   roughness: number
   metalness: number
   repeatMeters: number

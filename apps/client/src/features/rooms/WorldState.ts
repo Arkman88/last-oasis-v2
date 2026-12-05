@@ -1,3 +1,4 @@
+import { type DoorState } from '../doors/doorTypes'
 import { Inventory } from '../inventory/Inventory'
 import inventoryConfig from '../inventory/inventoryConfig.json'
 import { ITEM_CATALOG } from '../items/itemCatalog'
@@ -8,7 +9,7 @@ export type EntityState = {
   item?: { itemId: string; count: number }
   interaction?: { inspectionCount: number }
   light?: { enabled: boolean; authoredEnabled: boolean }
-  door?: { open: boolean }
+  door?: DoorState
   container?: { items: readonly string[] }
   equipment?: { enabled: boolean }
 }

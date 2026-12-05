@@ -1,0 +1,106 @@
+{
+  "tileMeters": 2,
+  "heightUsage": "Archived only; no bump or displacement",
+  "materials": {
+    "MAT-WALL-001": [
+      {
+        "source": "brushed_concrete_04_diff_1k.jpg",
+        "sourceSha256": "5dd957199bdbaa203b04ab39c7e8af02a0cd36013daad995592c53352beded4c",
+        "encoding": "Unmodified source copy",
+        "output": "brushed_concrete_04_diff_1k.jpg",
+        "outputSha256": "5dd957199bdbaa203b04ab39c7e8af02a0cd36013daad995592c53352beded4c"
+      },
+      {
+        "source": "brushed_concrete_04_nor_gl_1k.exr",
+        "sourceSha256": "291c8595482d7a805c66dea49e3c0c56105279c20c01c5747e95ad00d581dfab",
+        "width": 1024,
+        "height": 1024,
+        "sourceColorSpace": "Non-Color",
+        "minimum": 0.068359375,
+        "maximum": 1.0263671875,
+        "maxAbsoluteError": 0.0263671875,
+        "meanAbsoluteError": 0.0010672695934772491,
+        "clippedChannelFraction": 0.024584452311197918,
+        "maxNormalAngleErrorDegrees": 0.5252593159675598,
+        "encoding": "8-bit linear PNG, no color profile or gamma transform",
+        "output": "brushed_concrete_04_nor_gl_1k.png",
+        "outputSha256": "ee1f6ebb9cb474a76a1fca4c72de260d9fc16ca22314521ac3282b6949466c4d"
+      },
+      {
+        "source": "brushed_concrete_04_rough_1k.exr",
+        "sourceSha256": "8fd5c1602a2f4558632bafd7bab0decd0beacdd5b2c8b41dd26d1da43832ae6e",
+        "width": 1024,
+        "height": 1024,
+        "sourceColorSpace": "Non-Color",
+        "minimum": 0.64599609375,
+        "maximum": 1.00390625,
+        "maxAbsoluteError": 0.00390625,
+        "meanAbsoluteError": 0.0010026822565123439,
+        "clippedChannelFraction": 1.52587890625e-05,
+        "maxNormalAngleErrorDegrees": 0.0,
+        "encoding": "8-bit linear PNG, no color profile or gamma transform",
+        "output": "brushed_concrete_04_rough_1k.png",
+        "outputSha256": "3af4ef4735e7bca91794ad4ca547b5422c8304f700f1b1da8d5ab77a4ed61e1d"
+      },
+      {
+        "source": "brushed_concrete_04_disp_1k.png",
+        "sourceSha256": "e24fa632cd24efa46f3e9779ad28620f890ffb37ed5efacf32dd002ab68329fb",
+        "encoding": "Unmodified source copy",
+        "output": "brushed_concrete_04_disp_1k.png",
+        "outputSha256": "e24fa632cd24efa46f3e9779ad28620f890ffb37ed5efacf32dd002ab68329fb"
+      }
+    ],
+    "MAT-FLOOR-001": [
+      {
+        "source": "gravel_embedded_concrete_02_diff_1k.jpg",
+        "sourceSha256": "d90580bd8b4370826a65c23a69a4b257e214490426aa5f11eeffb805109d0e46",
+        "encoding": "Unmodified source copy",
+        "output": "gravel_embedded_concrete_02_diff_1k.jpg",
+        "outputSha256": "d90580bd8b4370826a65c23a69a4b257e214490426aa5f11eeffb805109d0e46"
+      },
+      {
+        "source": "gravel_embedded_concrete_02_nor_gl_1k.exr",
+        "sourceSha256": "25064a3f07ac3dab52563354d08f228501ac0588c3a2254d1caf90c8d31f4d6b",
+        "width": 1024,
+        "height": 1024,
+        "sourceColorSpace": "Non-Color",
+        "minimum": 0.0791015625,
+        "maximum": 1.0234375,
+        "maxAbsoluteError": 0.0234375,
+        "meanAbsoluteError": 0.0010401441249996424,
+        "clippedChannelFraction": 0.018273353576660156,
+        "maxNormalAngleErrorDegrees": 0.489789217710495,
+        "encoding": "8-bit linear PNG, no color profile or gamma transform",
+        "output": "gravel_embedded_concrete_02_nor_gl_1k.png",
+        "outputSha256": "8f5d9e8b76764ee2940ea131dfbe438e16dc5268754b0e7aed72440d6b33ca86"
+      },
+      {
+        "source": "gravel_embedded_concrete_02_rough_1k.exr",
+        "sourceSha256": "efd2e8de7d3692048a4fc6d3980defecbeaee0e98b9646abe2051b7db59b133d",
+        "width": 1024,
+        "height": 1024,
+        "sourceColorSpace": "Non-Color",
+        "minimum": 0.53662109375,
+        "maximum": 0.96484375,
+        "maxAbsoluteError": 0.001956939697265625,
+        "meanAbsoluteError": 0.0009817550890147686,
+        "clippedChannelFraction": 0.0,
+        "maxNormalAngleErrorDegrees": 0.0,
+        "encoding": "8-bit linear PNG, no color profile or gamma transform",
+        "output": "gravel_embedded_concrete_02_rough_1k.png",
+        "outputSha256": "23f96764ae0d94a83098fdc5778fe7f7e306626195944caf4cc57ed322c151f4"
+      },
+      {
+        "source": "gravel_embedded_concrete_02_disp_1k.png",
+        "sourceSha256": "1815c8b1dc371df95fdecd3bc088828b11672b706eccc9c1fcdee60d1a3434d1",
+        "encoding": "Unmodified source copy",
+        "output": "gravel_embedded_concrete_02_disp_1k.png",
+        "outputSha256": "1815c8b1dc371df95fdecd3bc088828b11672b706eccc9c1fcdee60d1a3434d1"
+      }
+    ]
+  },
+  "sources": [
+    "https://polyhaven.com/a/brushed_concrete_04",
+    "https://polyhaven.com/a/gravel_embedded_concrete_02"
+  ]
+}

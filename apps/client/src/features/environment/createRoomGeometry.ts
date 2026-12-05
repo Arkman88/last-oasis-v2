@@ -4,13 +4,15 @@ import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js'
 import { type FrameStutterDiagnostics } from '../diagnostics/FrameStutterDiagnostics'
 import { applyWorldSurfaceUvs } from '../surfaces/applyWorldSurfaceUvs'
 import { type MapDescription } from './MapDescription'
+import { getDoorWallCutouts } from './getDoorWallCutouts'
+import { subtractWallCutouts } from './subtractWallCutouts'
 
 type Block = { x: number; y: number; z: number; width: number; height: number; depth: number }
 type Input = {
   timeline: FrameStutterDiagnostics
   mapId: string | undefined
   room: MapDescription['rooms'][number]
-  defaults: Pick<MapDescription, 'ceilingHeightMeters' | 'wallThicknessMeters' | 'slabThicknessMeters'>
+  defaults: Pick<MapDescription, 'ceilingHeightMeters' | 'wallThicknessMeters' | 'slabThicknessMeters' | 'doors' | 'doorDefinitions'>
   geometry: BoxGeometry
   materials: readonly MeshStandardMaterial[]
 }
@@ -24,6 +26,7 @@ export const createRoomGeometry = ({ room, defaults, geometry, materials, timeli
   const batches: Block[][] = [[], [], []]
   const meshes: Mesh[] = []
   const surfaceMeshes = new Map<number, Mesh>()
+  const cutouts = getDoorWallCutouts({ roomId: room.id, ...defaults })
   const setMaterials = (materials: readonly MeshStandardMaterial[]) => {
     for (const [index, mesh] of surfaceMeshes) {
       const material = materials[index]
@@ -37,11 +40,19 @@ export const createRoomGeometry = ({ room, defaults, geometry, materials, timeli
     if (width > 0 && height > 0 && depth > 0) {
       const colliderStarted = performance.now()
 
-      batches[batch]?.push({ x, y, z, width, height, depth })
-      colliders.push(new Box3(
+      const bounds = new Box3(
         new Vector3(x - width / 2, y - height / 2, z - depth / 2),
         new Vector3(x + width / 2, y + height / 2, z + depth / 2),
-      ))
+      )
+      const pieces = batch === 0 ? subtractWallCutouts({ bounds, cutouts }) : [bounds]
+
+      for (const piece of pieces) {
+        const { min, max } = piece
+
+        batches[batch]?.push({ x: (min.x + max.x) / 2, y: (min.y + max.y) / 2, z: (min.z + max.z) / 2,
+          width: max.x - min.x, height: max.y - min.y, depth: max.z - min.z })
+        colliders.push(piece)
+      }
       timeline.recordMeasure('collider-create', colliderStarted, { mapId, roomId: room.id })
     }
   }

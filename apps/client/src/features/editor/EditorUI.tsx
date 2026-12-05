@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react'
 
+import { DoorInspector } from './DoorInspector'
 import manifest from '../../../../../assets/manifest.json'
 import { type EditorDocument } from './createEditorDocument'
 import { getEditableObject } from './getEditableObject'
@@ -119,6 +120,7 @@ export const EditorUI = ({ editor, children }: Input) => {
     <aside inert={play} className="editor-inspector" aria-label="Свойства объекта">
       <h2>Свойства</h2>
       {light !== undefined ? <LightInspector key={light.id} light={light} document={editor} /> : room !== undefined ? <RoomInspector key={room.id} room={room} document={editor} /> : object === undefined ? <p>Выберите свет, помещение, модель или препятствие.</p> : <TransformInspector key={object.id} object={object} document={editor} />}
+      <DoorInspector document={editor} />
       <SpawnInspector document={editor} />
       {warnings.length > 0 && <details open><summary>Предупреждения ({warnings.length})</summary><p className="editor-note">Эвристика, без точного алгоритма проверки проходимости.</p><ul>{warnings.map((warning, index) => <li key={index}>{warning}</li>)}</ul></details>}
       {message.length > 0 && <p className="editor-message" role="status">{message}</p>}

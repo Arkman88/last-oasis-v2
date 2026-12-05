@@ -17,6 +17,8 @@
   "rooms": [
     {
       "id": "main-corridor",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         6,
         40
@@ -31,8 +33,8 @@
           "openings": [
             {
               "offset": 0,
-              "width": 3,
-              "height": 3.2
+              "width": 2,
+              "height": 2.4
             }
           ]
         },
@@ -41,28 +43,28 @@
           "openings": [
             {
               "offset": -13.7,
-              "width": 1.6,
+              "width": 2.2,
               "height": 2.5
             },
             {
               "offset": -6.9,
-              "width": 2.4,
-              "height": 2.8
+              "width": 2.2,
+              "height": 2.5
             },
             {
               "offset": 2.4,
-              "width": 1.6,
-              "height": 2.5
+              "width": 1.2,
+              "height": 2.3
             },
             {
               "offset": 9.2,
-              "width": 2.4,
-              "height": 2.8
+              "width": 2.2,
+              "height": 2.5
             },
             {
               "offset": 15.5,
-              "width": 1.6,
-              "height": 2.5
+              "width": 1.2,
+              "height": 2.3
             }
           ]
         },
@@ -71,28 +73,28 @@
           "openings": [
             {
               "offset": -15.7,
-              "width": 1.6,
+              "width": 2.2,
               "height": 2.5
             },
             {
               "offset": -9.9,
-              "width": 2.4,
-              "height": 2.8
+              "width": 2.2,
+              "height": 2.5
             },
             {
               "offset": -5.1,
-              "width": 2.4,
-              "height": 2.8
+              "width": 2.2,
+              "height": 2.5
             },
             {
               "offset": 2.2,
-              "width": 2.4,
-              "height": 2.8
+              "width": 2.2,
+              "height": 2.5
             },
             {
               "offset": 14.0,
-              "width": 1.6,
-              "height": 2.5
+              "width": 1.2,
+              "height": 2.3
             }
           ]
         }
@@ -101,6 +103,8 @@
     },
     {
       "id": "administration",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         9
@@ -126,6 +130,8 @@
     },
     {
       "id": "side-corridor-west",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         3
@@ -151,6 +157,8 @@
     },
     {
       "id": "canteen",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         10
@@ -176,6 +184,8 @@
     },
     {
       "id": "server-room",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         8
@@ -201,6 +211,8 @@
     },
     {
       "id": "security-post",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         5
@@ -226,6 +238,8 @@
     },
     {
       "id": "residential-block",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         12
@@ -251,6 +265,8 @@
     },
     {
       "id": "storage",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         11
@@ -276,6 +292,8 @@
     },
     {
       "id": "side-corridor-east",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         3
@@ -301,6 +319,8 @@
     },
     {
       "id": "workshop",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         6
@@ -326,6 +346,8 @@
     },
     {
       "id": "airlock-control",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         14,
         5
@@ -351,6 +373,8 @@
     },
     {
       "id": "airlock",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         12,
         6
@@ -377,8 +401,8 @@
           "openings": [
             {
               "offset": 0,
-              "width": 3.5,
-              "height": 3.2
+              "width": 3,
+              "height": 2.8
             }
           ]
         }
@@ -386,6 +410,8 @@
     },
     {
       "id": "medical-corridor-turn",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         6,
         3
@@ -404,8 +430,8 @@
           "openings": [
             {
               "offset": 0,
-              "width": 3,
-              "height": 3.2
+              "width": 2,
+              "height": 2.4
             }
           ]
         },
@@ -417,6 +443,8 @@
     },
     {
       "id": "medical-corridor",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         10,
         3
@@ -438,6 +466,8 @@
     },
     {
       "id": "medical-bay",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         16,
         8
@@ -456,8 +486,8 @@
           "openings": [
             {
               "offset": 0,
-              "width": 1.6,
-              "height": 2.5
+              "width": 1.2,
+              "height": 2.3
             }
           ]
         },
@@ -470,8 +500,8 @@
           "openings": [
             {
               "offset": 0,
-              "width": 1.6,
-              "height": 2.5
+              "width": 2,
+              "height": 2.4
             }
           ]
         }
@@ -479,6 +509,8 @@
     },
     {
       "id": "treatment-room",
+      "wallMaterialId": "MAT-WALL-001",
+      "floorMaterialId": "MAT-FLOOR-001",
       "size": [
         16,
         8
@@ -1253,6 +1285,787 @@
       "penumbra": 0.5,
       "enabled": true,
       "castShadow": false
+    }
+  ],
+  "doorDefinitions": [
+    {
+      "id": "swing",
+      "name": "Распашная",
+      "assetId": "door_swing_d001",
+      "openingWidthMeters": 1.2,
+      "openingHeightMeters": 2.3,
+      "openingSeconds": 0.8,
+      "closingSeconds": 1,
+      "requiresPower": false,
+      "opaque": true,
+      "leaves": [
+        {
+          "nodeName": "Hinge_L",
+          "motion": "rotate",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1,
+          "travel": 1.5707963267948966,
+          "closedPosition": [
+            -0.5,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              0.5,
+              1.1,
+              0
+            ],
+            "size": [
+              0.974,
+              2.165,
+              0.07
+            ]
+          },
+          "jambClearanceMeters": 0.16
+        }
+      ],
+      "frame": [
+        {
+          "center": [
+            -0.55,
+            1.1,
+            0
+          ],
+          "size": [
+            0.1,
+            2.2,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            0.55,
+            1.1,
+            0
+          ],
+          "size": [
+            0.1,
+            2.2,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            0,
+            2.25,
+            0
+          ],
+          "size": [
+            1.2,
+            0.1,
+            0.22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sliding",
+      "name": "Раздвижная",
+      "assetId": "door_sliding_d002",
+      "openingWidthMeters": 2,
+      "openingHeightMeters": 2.4,
+      "openingSeconds": 1.2,
+      "closingSeconds": 1.5,
+      "requiresPower": true,
+      "opaque": true,
+      "leaves": [
+        {
+          "nodeName": "Slide_L",
+          "motion": "translate",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": -1,
+          "travel": 0.92,
+          "closedPosition": [
+            -0.9,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              0.45,
+              1.15,
+              0
+            ],
+            "size": [
+              0.874,
+              2.2649999999999997,
+              0.12
+            ]
+          },
+          "jambClearanceMeters": 0
+        },
+        {
+          "nodeName": "Slide_R",
+          "motion": "translate",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": 1,
+          "travel": 0.92,
+          "closedPosition": [
+            0.9,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              -0.45,
+              1.15,
+              0
+            ],
+            "size": [
+              0.874,
+              2.2649999999999997,
+              0.12
+            ]
+          },
+          "jambClearanceMeters": 0
+        }
+      ],
+      "frame": [
+        {
+          "center": [
+            -0.9500000000000001,
+            1.15,
+            0
+          ],
+          "size": [
+            0.1,
+            2.3,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            0.9500000000000001,
+            1.15,
+            0
+          ],
+          "size": [
+            0.1,
+            2.3,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            0,
+            2.3499999999999996,
+            0
+          ],
+          "size": [
+            2.0,
+            0.1,
+            0.22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "technical",
+      "name": "Двухстворчатая распашная",
+      "assetId": "door_technical_d003",
+      "openingWidthMeters": 2.2,
+      "openingHeightMeters": 2.5,
+      "openingSeconds": 0.8,
+      "closingSeconds": 1,
+      "requiresPower": false,
+      "opaque": true,
+      "leaves": [
+        {
+          "nodeName": "Hinge_L",
+          "motion": "rotate",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": 1,
+          "travel": 1.5707963267948966,
+          "closedPosition": [
+            -1.0,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              0.5,
+              1.2,
+              0
+            ],
+            "size": [
+              0.974,
+              2.3649999999999998,
+              0.12
+            ]
+          },
+          "jambClearanceMeters": 0.16
+        },
+        {
+          "nodeName": "Hinge_R",
+          "motion": "rotate",
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "direction": -1,
+          "travel": 1.5707963267948966,
+          "closedPosition": [
+            1.0,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              -0.5,
+              1.2,
+              0
+            ],
+            "size": [
+              0.974,
+              2.3649999999999998,
+              0.12
+            ]
+          },
+          "jambClearanceMeters": 0.16
+        }
+      ],
+      "frame": [
+        {
+          "center": [
+            -1.05,
+            1.2,
+            0
+          ],
+          "size": [
+            0.1,
+            2.4,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            1.05,
+            1.2,
+            0
+          ],
+          "size": [
+            0.1,
+            2.4,
+            0.22
+          ]
+        },
+        {
+          "center": [
+            0,
+            2.4499999999999997,
+            0
+          ],
+          "size": [
+            2.2,
+            0.1,
+            0.22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bulkhead",
+      "name": "Герметичная секторная · V3",
+      "assetId": "door_bulkhead_d004_v3",
+      "openingWidthMeters": 3,
+      "openingHeightMeters": 2.8,
+      "openingSeconds": 1.2,
+      "closingSeconds": 1.5,
+      "requiresPower": true,
+      "opaque": true,
+      "leaves": [
+        {
+          "nodeName": "Slide_L",
+          "motion": "translate",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": -1,
+          "travel": 1.52,
+          "closedPosition": [
+            -1.5,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              0.75,
+              1.4,
+              0
+            ],
+            "size": [
+              1.49,
+              2.77,
+              0.2
+            ]
+          },
+          "jambClearanceMeters": 0
+        },
+        {
+          "nodeName": "Slide_R",
+          "motion": "translate",
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "direction": 1,
+          "travel": 1.52,
+          "closedPosition": [
+            1.5,
+            0,
+            0
+          ],
+          "collider": {
+            "center": [
+              -0.75,
+              1.4,
+              0
+            ],
+            "size": [
+              1.49,
+              2.77,
+              0.2
+            ]
+          },
+          "jambClearanceMeters": 0
+        }
+      ],
+      "frame": [
+        {
+          "center": [
+            -2.35,
+            1.4,
+            0
+          ],
+          "size": [
+            1.7,
+            2.8,
+            0.65
+          ]
+        },
+        {
+          "center": [
+            2.35,
+            1.4,
+            0
+          ],
+          "size": [
+            1.7,
+            2.8,
+            0.65
+          ]
+        },
+        {
+          "center": [
+            0,
+            3.15,
+            0
+          ],
+          "size": [
+            6.4,
+            0.7,
+            0.65
+          ]
+        },
+        {
+          "center": [
+            -1.51,
+            1.4,
+            -0.225
+          ],
+          "size": [
+            0.035,
+            2.8,
+            0.045
+          ]
+        },
+        {
+          "center": [
+            -1.51,
+            1.4,
+            0.225
+          ],
+          "size": [
+            0.035,
+            2.8,
+            0.045
+          ]
+        },
+        {
+          "center": [
+            1.51,
+            1.4,
+            -0.225
+          ],
+          "size": [
+            0.035,
+            2.8,
+            0.045
+          ]
+        },
+        {
+          "center": [
+            1.51,
+            1.4,
+            0.225
+          ],
+          "size": [
+            0.035,
+            2.8,
+            0.045
+          ]
+        }
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "door-medical-corridor-turn",
+      "definitionId": "sliding",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "medical-corridor-turn",
+        "portal": {
+          "axis": "z",
+          "coordinate": 0.15000000000000002,
+          "start": -1.0,
+          "end": 1.0,
+          "height": 2.4
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-airlock-control",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "airlock-control",
+        "portal": {
+          "axis": "x",
+          "coordinate": 3.1500000000000004,
+          "start": -36.800000000000004,
+          "end": -34.6,
+          "height": 2.5
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-workshop",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "workshop",
+        "portal": {
+          "axis": "x",
+          "coordinate": 3.1500000000000004,
+          "start": -31.0,
+          "end": -28.799999999999997,
+          "height": 2.5
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-side-corridor-east",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "side-corridor-east",
+        "portal": {
+          "axis": "x",
+          "coordinate": 3.1500000000000004,
+          "start": -26.200000000000003,
+          "end": -24.0,
+          "height": 2.5
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-storage",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "storage",
+        "portal": {
+          "axis": "x",
+          "coordinate": 3.1500000000000004,
+          "start": -18.900000000000002,
+          "end": -16.7,
+          "height": 2.5
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-residential-block",
+      "definitionId": "swing",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "residential-block",
+        "portal": {
+          "axis": "x",
+          "coordinate": 3.1500000000000004,
+          "start": -6.6,
+          "end": -5.4,
+          "height": 2.3
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-security-post",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "security-post",
+        "portal": {
+          "axis": "x",
+          "coordinate": -3.1500000000000004,
+          "start": -34.800000000000004,
+          "end": -32.6,
+          "height": 2.5
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-server-room",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "server-room",
+        "portal": {
+          "axis": "x",
+          "coordinate": -3.1500000000000004,
+          "start": -28.0,
+          "end": -25.799999999999997,
+          "height": 2.5
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-canteen",
+      "definitionId": "swing",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "canteen",
+        "portal": {
+          "axis": "x",
+          "coordinate": -3.1500000000000004,
+          "start": -18.200000000000003,
+          "end": -17.0,
+          "height": 2.3
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-side-corridor-west",
+      "definitionId": "technical",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "side-corridor-west",
+        "portal": {
+          "axis": "x",
+          "coordinate": -3.1500000000000004,
+          "start": -11.9,
+          "end": -9.700000000000001,
+          "height": 2.5
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-administration",
+      "definitionId": "swing",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "administration",
+        "portal": {
+          "axis": "x",
+          "coordinate": -3.1500000000000004,
+          "start": -5.1,
+          "end": -3.9,
+          "height": 2.3
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-medical-bay",
+      "definitionId": "sliding",
+      "connection": {
+        "fromRoomId": "medical-corridor",
+        "toRoomId": "medical-bay",
+        "portal": {
+          "axis": "z",
+          "coordinate": 3.4499999999999997,
+          "start": -9.3,
+          "end": -7.300000000000001,
+          "height": 2.4
+        }
+      },
+      "side": -1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-treatment-room",
+      "definitionId": "swing",
+      "connection": {
+        "fromRoomId": "medical-bay",
+        "toRoomId": "treatment-room",
+        "portal": {
+          "axis": "x",
+          "coordinate": -16.450000000000003,
+          "start": 7.0,
+          "end": 8.2,
+          "height": 2.3
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
+    },
+    {
+      "id": "door-airlock",
+      "definitionId": "bulkhead",
+      "connection": {
+        "fromRoomId": "main-corridor",
+        "toRoomId": "airlock",
+        "portal": {
+          "axis": "z",
+          "coordinate": -40.15,
+          "start": -1.5,
+          "end": 1.5,
+          "height": 2.8
+        }
+      },
+      "side": 1,
+      "direction": 1,
+      "initial": {
+        "open": false,
+        "locked": false,
+        "powered": true,
+        "fault": false
+      }
     }
   ]
 }
